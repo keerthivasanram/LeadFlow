@@ -1,4 +1,7 @@
 # 🚀 LeadFlow AI
+
+**[Project report · LeadFlow · Lead intake and campaign management](PROJECT_REPORT.md)**
+
 **The AI-Native CRM & Campaign Orchestration Platform**
 
 LeadFlow is a state-of-the-art SaaS platform built for modern marketing teams. It combines robust lead management, multi-channel campaign deployment, and an intelligent workflow engine—all powered by Google Gemini 3.5 Flash.
